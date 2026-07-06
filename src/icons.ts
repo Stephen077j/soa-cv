@@ -1,0 +1,97 @@
+export type IconDef = { char: string; name: string; category: string };
+
+export const ICONS: IconDef[] = [
+	// Contact
+	{ char: "📞", name: "téléphone", category: "Contact" },
+	{ char: "📱", name: "mobile", category: "Contact" },
+	{ char: "✉️", name: "e-mail", category: "Contact" },
+	{ char: "📍", name: "adresse", category: "Contact" },
+	{ char: "🌐", name: "site web", category: "Contact" },
+	{ char: "🔗", name: "lien", category: "Contact" },
+	{ char: "💼", name: "linkedin travail", category: "Contact" },
+	{ char: "🐙", name: "github", category: "Contact" },
+	{ char: "✍️", name: "blog", category: "Contact" },
+	{ char: "🎂", name: "date de naissance", category: "Contact" },
+	{ char: "🚗", name: "permis voiture", category: "Contact" },
+	{ char: "🏍", name: "permis moto", category: "Contact" },
+	// Réseaux sociaux
+	{ char: "📘", name: "facebook", category: "Réseaux" },
+	{ char: "📸", name: "instagram", category: "Réseaux" },
+	{ char: "🐦", name: "twitter x", category: "Réseaux" },
+	{ char: "▶️", name: "youtube", category: "Réseaux" },
+	{ char: "🎵", name: "tiktok musique", category: "Réseaux" },
+	{ char: "💬", name: "whatsapp message", category: "Réseaux" },
+	{ char: "✈️", name: "telegram", category: "Réseaux" },
+	{ char: "🏀", name: "dribbble", category: "Réseaux" },
+	{ char: "🎨", name: "behance design", category: "Réseaux" },
+	// Métiers
+	{ char: "💻", name: "développeur code", category: "Métiers" },
+	{ char: "⚙️", name: "ingénieur technique", category: "Métiers" },
+	{ char: "📊", name: "marketing analyse", category: "Métiers" },
+	{ char: "📈", name: "finance croissance", category: "Métiers" },
+	{ char: "🧮", name: "comptabilité calcul", category: "Métiers" },
+	{ char: "⚖️", name: "juridique droit", category: "Métiers" },
+	{ char: "🩺", name: "santé médecin", category: "Métiers" },
+	{ char: "🏥", name: "hôpital", category: "Métiers" },
+	{ char: "📚", name: "enseignant livres", category: "Métiers" },
+	{ char: "🎓", name: "diplôme étudiant", category: "Métiers" },
+	{ char: "🤝", name: "commercial partenariat", category: "Métiers" },
+	{ char: "👥", name: "ressources humaines équipe", category: "Métiers" },
+	{ char: "🗂", name: "gestion projet dossiers", category: "Métiers" },
+	{ char: "🏗", name: "construction chantier", category: "Métiers" },
+	{ char: "🔬", name: "recherche science", category: "Métiers" },
+	{ char: "🍳", name: "cuisine chef", category: "Métiers" },
+	{ char: "✂️", name: "coiffure artisanat", category: "Métiers" },
+	{ char: "📷", name: "photographe", category: "Métiers" },
+	{ char: "🎬", name: "vidéo cinéma", category: "Métiers" },
+	{ char: "🚚", name: "logistique transport", category: "Métiers" },
+	// Compétences
+	{ char: "⭐", name: "étoile compétence", category: "Compétences" },
+	{ char: "🏆", name: "trophée récompense", category: "Compétences" },
+	{ char: "🥇", name: "médaille premier", category: "Compétences" },
+	{ char: "🎖", name: "distinction", category: "Compétences" },
+	{ char: "✅", name: "validé certifié", category: "Compétences" },
+	{ char: "🧠", name: "intelligence savoir", category: "Compétences" },
+	{ char: "💡", name: "idée créativité", category: "Compétences" },
+	{ char: "🎯", name: "objectif cible", category: "Compétences" },
+	{ char: "🚀", name: "fusée ambition", category: "Compétences" },
+	{ char: "🔑", name: "clé compétence", category: "Compétences" },
+	// Langues
+	{ char: "🗣", name: "langue parler", category: "Langues" },
+	{ char: "🇫🇷", name: "français france", category: "Langues" },
+	{ char: "🇬🇧", name: "anglais royaume-uni", category: "Langues" },
+	{ char: "🇺🇸", name: "anglais états-unis", category: "Langues" },
+	{ char: "🇪🇸", name: "espagnol espagne", category: "Langues" },
+	{ char: "🇩🇪", name: "allemand allemagne", category: "Langues" },
+	{ char: "🇮🇹", name: "italien italie", category: "Langues" },
+	{ char: "🇨🇳", name: "chinois chine", category: "Langues" },
+	{ char: "🇯🇵", name: "japonais japon", category: "Langues" },
+	{ char: "🇲🇬", name: "malagasy madagascar", category: "Langues" },
+	// Loisirs
+	{ char: "⚽", name: "football sport", category: "Loisirs" },
+	{ char: "🏃", name: "course running", category: "Loisirs" },
+	{ char: "🏊", name: "natation", category: "Loisirs" },
+	{ char: "🚴", name: "vélo cyclisme", category: "Loisirs" },
+	{ char: "🧘", name: "yoga méditation", category: "Loisirs" },
+	{ char: "🎹", name: "piano musique", category: "Loisirs" },
+	{ char: "🎸", name: "guitare musique", category: "Loisirs" },
+	{ char: "🎧", name: "musique écoute", category: "Loisirs" },
+	{ char: "📖", name: "lecture livre", category: "Loisirs" },
+	{ char: "🎮", name: "jeux vidéo gaming", category: "Loisirs" },
+	{ char: "♟", name: "échecs stratégie", category: "Loisirs" },
+	{ char: "🌍", name: "voyage monde", category: "Loisirs" },
+	{ char: "🥾", name: "randonnée nature", category: "Loisirs" },
+	{ char: "🌱", name: "jardinage nature", category: "Loisirs" },
+	{ char: "🐶", name: "animaux chien", category: "Loisirs" },
+	{ char: "🎭", name: "théâtre art", category: "Loisirs" },
+	{ char: "🖌", name: "peinture dessin", category: "Loisirs" },
+	{ char: "🍰", name: "pâtisserie cuisine", category: "Loisirs" },
+];
+
+export const ICON_CATEGORIES = [...new Set(ICONS.map((i) => i.category))];
+
+export function searchIcons(query: string): IconDef[] {
+	const q = query.trim().toLowerCase();
+	if (!q) return ICONS;
+	return ICONS.filter((i) => i.name.includes(q) || i.category.toLowerCase().includes(q));
+}

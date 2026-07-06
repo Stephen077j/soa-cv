@@ -1,0 +1,31 @@
+{
+	"name": "soa-cv",
+	"private": true,
+	"version": "2.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"typecheck": "tsc --noEmit",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"docx": "^9.5.0",
+		"fflate": "^0.8.3",
+		"html-to-image": "^1.11.13",
+		"lucide": "^1.23.0",
+		"pdfjs-dist": "^6.1.200",
+		"qrcode": "^1.5.4",
+		"react": "^19.1.0",
+		"react-dom": "^19.1.0",
+		"zustand": "^5.0.5"
+	},
+	"devDependencies": {
+		"@types/qrcode": "^1.5.5",
+		"@types/react": "^19.1.0",
+		"@types/react-dom": "^19.1.0",
+		"@vitejs/plugin-react": "^4.5.0",
+		"typescript": "^5.8.3",
+		"vite": "^6.3.5"
+	}
+}
