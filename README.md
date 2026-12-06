@@ -1,5 +1,7 @@
 # SOA-cv
 
+**Essayer en ligne : https://stephen077j.github.io/soa-cv/**
+
 Éditeur de CV moderne façon Figma/Canva, **100 % local** — aucun compte, aucune base de données,
 aucun serveur. Vos CV vivent dans votre navigateur (localStorage) et s'exportent en PDF, Word, PNG,
 JPEG et JSON.
